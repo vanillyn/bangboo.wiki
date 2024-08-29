@@ -1,7 +1,20 @@
-![](https://cdn.discordapp.com/attachments/1276682288494678132/1277355764830310501/Untitled23.png?ex=66ccddc2&is=66cb8c42&hm=8e2a4930bec7684a1cd98b9d31fdffc8862fe2f74183b120e59f07266091bb32&)
+![](https://github.com/vanillyn/bangboo/blob/main/assets/github/wiki/landing/header.png?raw=true)
 
 # Welcome to the Bangboo Mod wiki.
-version 0.0.5
+version 0.0.6
 
-This wiki is here! It will be useless for a while though.
+This mod aims to add [Bangboo](https://zenless-zone-zero.fandom.com/wiki/Bangboo) and all it's functionality from Zenless Zone Zero!
 
+[Zenless Zone Zero](https://en.wikipedia.org/wiki/Zenless_Zone_Zero) is a Rogue-lite RPG developed and published by Hoyoverse.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+(Disclaimer: This project is unofficial, it is not from Zenless Zone Zero or Hoyoverse.)
+
+(Disclaimer: This project is not finished, it is not recommended to play using this mod in its current state)
